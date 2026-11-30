@@ -1,0 +1,7 @@
+---
+layout: null
+permalink: /vincitori.csv
+---
+ISBN
+{% capture year_list %}{% for entry in site.data.editions %}{{ entry[0] }},{% endfor %}{% endcapture %}{% assign years = year_list | split: ',' | sort | reverse %}{% for year in years %}{% assign edition = site.data.editions[year] %}{% assign winners = edition.books | where_exp: 'book', 'book.rank > 0' %}{% for book in winners %}{% if book.isbn and book.isbn != '' %}"{{ book.isbn | replace: '"', '""' }}"
+{% endif %}{% endfor %}{% endfor %}

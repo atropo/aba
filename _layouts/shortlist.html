@@ -1,0 +1,11 @@
+---
+layout: aba
+---
+{% assign edition = site.data.editions[page.edition] %}
+<div class="wrap page-content">
+  <a class="back-link" href="{{ page.edition_url | relative_url }}">← Edizione {{ edition.year }}</a>
+  <div class="page-heading"><p class="eyebrow">Anna Book Awards · {{ edition.year }}</p><h1>La shortlist</h1><p class="lead">Cinque libri in corsa per il premio.</p></div>
+  {% if edition.provisional %}<p class="notice">I libri di questa shortlist sono segnaposto: i dati sono provvisori.</p>{% endif %}
+  {% if edition.books.size > 0 %}<div class="book-grid">{% for book in edition.books %}{% include book-card.html book=book %}{% endfor %}</div>
+  {% else %}<div class="empty-state"><h2>La shortlist è in arrivo</h2><p>La selezione dei cinque candidati sarà pubblicata qui.</p></div>{% endif %}
+</div>

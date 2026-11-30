@@ -1,0 +1,15 @@
+---
+layout: aba
+---
+{% assign edition = site.data.editions[page.edition] %}
+<div class="wrap page-content">
+  <a class="back-link" href="{{ '/edizioni/' | relative_url }}">← Tutte le edizioni</a>
+  <div class="page-heading"><p class="eyebrow">Anna Book Awards</p><h1>Edizione {{ edition.year }}</h1><p class="lead">I libri che hanno fatto parte di questa edizione.</p></div>
+  {% if edition.provisional %}<p class="notice">I libri e la classifica di questa edizione sono segnaposto: i dati sono provvisori.</p>{% endif %}
+  <section aria-labelledby="podium"><div class="section-heading"><div><p class="eyebrow">La classifica</p><h2 id="podium">Il podio</h2></div></div>
+    {% assign winners = edition.books | where_exp: 'book', 'book.rank > 0' | sort: 'rank' %}
+    {% if winners.size > 0 %}<div class="book-grid">{% for book in winners %}{% include book-card.html book=book rank=book.rank %}{% endfor %}</div>
+    {% else %}<div class="empty-state"><h3>La classifica deve ancora essere annunciata</h3><p>Qui troverai i libri premiati quando saranno disponibili.</p></div>{% endif %}
+  </section>
+  <div class="next-step"><div><p class="eyebrow">Cinque libri, una selezione</p><h2>La shortlist {{ edition.year }}</h2><p>Scopri tutti i titoli candidati all'edizione.</p></div><a class="button" href="{{ page.shortlist_url | relative_url }}">Vai alla shortlist <span aria-hidden="true">↗</span></a></div>
+</div>

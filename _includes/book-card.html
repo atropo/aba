@@ -1,0 +1,17 @@
+<article class="book-card">
+  <div class="book-cover">
+    {% if include.book.cover and include.book.cover != '' %}
+      <img src="{{ include.book.cover | relative_url }}" alt="Copertina di {{ include.book.title | escape }}" loading="lazy">
+    {% else %}
+      <div class="cover-placeholder" aria-label="Copertina non disponibile"><span>ABA</span><small>Copertina<br>non disponibile</small></div>
+    {% endif %}
+  </div>
+  <div class="book-info">
+    {% if include.rank %}<p class="eyebrow">{{ include.rank }}º classificato</p>{% endif %}
+    <h3>{{ include.book.title | escape }}</h3>
+    {% if include.book.author and include.book.author != '' %}<p class="book-author">{{ include.book.author | escape }}</p>{% endif %}
+    {% if include.book.publisher and include.book.publisher != '' %}<p class="book-meta">{{ include.book.publisher | escape }}</p>{% endif %}
+    {% if include.book.isbn and include.book.isbn != '' %}<p class="book-meta">ISBN {{ include.book.isbn | escape }}</p>{% endif %}
+    {% if include.book.description and include.book.description != '' %}<p>{{ include.book.description | escape }}</p>{% endif %}
+  </div>
+</article>

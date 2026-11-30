@@ -1,0 +1,10 @@
+---
+layout: aba
+title: Esportazione vincitori
+permalink: /esportazione/
+---
+<div class="wrap page-content"><div class="page-heading"><p class="eyebrow">La raccolta</p><h1>Esporta i vincitori</h1><p class="lead">Il CSV raccoglie gli ISBN dei libri sul podio, per importarli su Goodreads.</p><a class="button" href="{{ '/vincitori.csv' | relative_url }}">Scarica il CSV <span aria-hidden="true">↓</span></a></div>
+<section><h2>Libri senza ISBN</h2><p>Questi libri sono esclusi dal CSV finché non viene aggiunto il loro ISBN.</p>
+{% capture year_list %}{% for entry in site.data.editions %}{{ entry[0] }},{% endfor %}{% endcapture %}{% assign years = year_list | split: ',' | sort | reverse %}{% assign missing = 0 %}
+<ul>{% for year in years %}{% assign edition = site.data.editions[year] %}{% for book in edition.books %}{% if book.rank and book.rank > 0 %}{% if book.isbn == nil or book.isbn == '' %}{% assign missing = missing | plus: 1 %}<li>{{ edition.year }} · {{ book.title | escape }}{% if edition.provisional %} (dato provvisorio){% endif %}</li>{% endif %}{% endif %}{% endfor %}{% endfor %}</ul>
+{% if missing == 0 %}<p>Nessun libro escluso per ISBN mancante.</p>{% endif %}</section></div>

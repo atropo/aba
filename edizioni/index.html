@@ -1,0 +1,7 @@
+---
+layout: aba
+title: Edizioni
+permalink: /edizioni/
+---
+<div class="wrap page-content"><div class="page-heading"><p class="eyebrow">L'archivio</p><h1>Le edizioni</h1><p class="lead">Un anno dopo l'altro, i libri degli Anna Book Awards.</p></div>
+{% capture year_list %}{% for entry in site.data.editions %}{{ entry[0] }},{% endfor %}{% endcapture %}{% assign years = year_list | split: ',' | sort | reverse %}<div class="edition-list">{% for year in years %}{% assign edition = site.data.editions[year] %}<a class="edition-row" href="{{ '/edizioni/' | append: edition.year | append: '/' | relative_url }}"><span><span class="eyebrow">Edizione</span><strong>{{ edition.year }}</strong>{% if edition.provisional %}<small>Dati provvisori</small>{% elsif edition.books.size == 0 %}<small>Shortlist in arrivo</small>{% endif %}</span><span class="edition-arrow" aria-hidden="true">↗</span></a>{% endfor %}</div><p class="archive-link"><a class="text-link" href="{{ '/esportazione/' | relative_url }}">Esporta i vincitori →</a></p></div>
