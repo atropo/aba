@@ -1,0 +1,12 @@
+---
+layout: page
+title: Nomination 2024
+description: I libri candidati agli Anna Book Awards 2024.
+permalink: /edizione-2024/nomination/
+---
+<h1>Nomination 2024</h1>
+<p>I sei libri candidati agli Anna Book Awards 2024.</p>
+<div class="edition-books">
+{% for book in site.data.editions['2024'].books %}{% include edition-book.html book=book %}{% endfor %}
+</div>
+<p><a href="{{ '/edizione-2024/' | relative_url }}">← Torna all'edizione 2024</a></p>

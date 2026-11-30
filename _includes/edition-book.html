@@ -1,0 +1,8 @@
+<article class="edition-book">
+  <img src="{{ include.book.cover | relative_url }}" alt="Copertina di {{ include.book.title | escape }}" loading="lazy">
+  <div>
+    {% if include.book.rank and include.show_rank %}<p class="edition-rank">{{ include.book.rank }}º classificato</p>{% endif %}
+    <h3>{{ include.book.title | escape }}</h3>
+    <p>{{ include.book.author | escape }}<br>{{ include.book.publisher | escape }}<br>ISBN {{ include.book.isbn | escape }}</p>
+  </div>
+</article>

@@ -1,16 +1,36 @@
 year: 2024
-provisional: true
+provisional: false
 books:
-  - title: "Libro segnaposto 1"
-    author: "Autore da definire"
-    rank: 1
-  - title: "Libro segnaposto 2"
-    author: "Autore da definire"
+  - title: Novecento
+    author: Alessandro Baricco
+    publisher: Feltrinelli
+    isbn: "9788807895746"
+    cover: /assets/img/covers/2024/novecento.jpg
     rank: 2
-  - title: "Libro segnaposto 3"
-    author: "Autore da definire"
+  - title: Il Vangelo secondo Gesù Cristo
+    author: José Saramago
+    publisher: Feltrinelli
+    isbn: "9788807897085"
+    cover: /assets/img/covers/2024/vangelo.jpg
     rank: 3
-  - title: "Libro segnaposto 4"
-    author: "Autore da definire"
-  - title: "Libro segnaposto 5"
-    author: "Autore da definire"
+  - title: I pesci non hanno gambe
+    author: Jón Kalman Stefánsson
+    publisher: Iperborea
+    isbn: "9788870914474"
+    cover: /assets/img/covers/2024/pesci.jpg
+  - title: Meridiano di sangue
+    author: Cormac McCarthy
+    publisher: Einaudi
+    isbn: "9788806223229"
+    cover: /assets/img/covers/2024/meridiano.jpg
+    rank: 1
+  - title: Il colore viola
+    author: Alice Walker
+    publisher: SUR
+    isbn: "9788869985096"
+    cover: /assets/img/covers/2024/viola.jpg
+  - title: Santo mostro
+    author: Allan Gurganus
+    publisher: Playground
+    isbn: "9788899452001"
+    cover: /assets/img/covers/2024/mostro.jpg
