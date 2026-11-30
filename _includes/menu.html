@@ -2,5 +2,11 @@
     <nav id="navigation">
       <h2>Menu</h2>
       {% include links.html %}
+      <h2>Edizioni</h2>
+      <ul>
+        {% for post in site.posts %}
+          <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
     </nav>
 </aside>

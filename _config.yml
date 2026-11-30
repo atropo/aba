@@ -13,8 +13,6 @@ menu:
     url: /
   - title: Il premio
     url: /about/
-  - title: Contatti
-    url: /contact/
   - title: Feed
     url: /feed.xml
 
