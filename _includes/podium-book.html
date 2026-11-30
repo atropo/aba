@@ -1,0 +1,9 @@
+<article class="podium-book">
+  <p class="podium-rank">{% case include.book.rank %}{% when 1 %}Primo classificato{% when 2 %}Secondo classificato{% when 3 %}Terzo classificato{% else %}{{ include.book.rank }}º classificato{% endcase %}</p>
+  <img src="{{ include.book.cover | relative_url }}" alt="Copertina di {{ include.book.title | escape }}" loading="lazy">
+  <div class="podium-details">
+    <h3>{{ include.book.title | escape }}</h3>
+    <p>{{ include.book.author | escape }} · {{ include.book.publisher | escape }}<br>ISBN {{ include.book.isbn | escape }}</p>
+    <p>{{ include.book.description | escape }}</p>
+  </div>
+</article>

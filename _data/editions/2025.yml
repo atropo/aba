@@ -1,16 +1,34 @@
 year: 2025
-provisional: true
+provisional: false
 books:
-  - title: "Libro segnaposto 1"
-    author: "Autore da definire"
-    rank: 1
-  - title: "Libro segnaposto 2"
-    author: "Autore da definire"
+  - title: Paradiso e inferno
+    author: Jón Kalman Stefánsson
+    publisher: Iperborea
+    isbn: "9788870911909"
+    cover: /assets/img/covers/2025/paradiso.jpg
+    description: "In un villaggio di pescatori islandese, due giovani amici affrontano il mare e il gelo. Dopo una tragedia, uno di loro intraprende un viaggio in cerca di un senso alla vita, accompagnato dal potere delle parole."
     rank: 2
-  - title: "Libro segnaposto 3"
-    author: "Autore da definire"
+  - title: Skippy muore
+    author: Paul Murray
+    publisher: ISBN Edizioni
+    isbn: "9788876381713"
+    cover: /assets/img/covers/2025/skippy.jpg
+    description: "In un collegio di Dublino, la morte di Skippy scuote la vita dei suoi compagni e degli insegnanti. Tra amicizie, desideri e difficoltà dell’adolescenza, Paul Murray racconta una comunità sospesa tra comicità e tragedia."
+    rank: 1
+  - title: Stoner
+    author: John Williams
+    publisher: Fazi
+    isbn: "9788864112367"
+    cover: /assets/img/covers/2025/stoner.jpg
+    description: "William Stoner, figlio di agricoltori del Missouri, scopre la letteratura all’università e sceglie di dedicarle la propria vita. Il romanzo segue il suo percorso di insegnante, tra passioni, delusioni e piccoli atti di resistenza."
     rank: 3
-  - title: "Libro segnaposto 4"
-    author: "Autore da definire"
-  - title: "Libro segnaposto 5"
-    author: "Autore da definire"
+  - title: Luce d’agosto
+    author: William Faulkner
+    publisher: Adelphi
+    isbn: "9788845928178"
+    cover: /assets/img/covers/2025/luce.jpg
+  - title: I fiori blu
+    author: Raymond Queneau
+    publisher: Einaudi
+    isbn: "9788806175160"
+    cover: /assets/img/covers/2025/fiori.jpg

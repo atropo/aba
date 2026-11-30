@@ -1,0 +1,12 @@
+---
+layout: page
+title: Nomination 2025
+description: I libri candidati agli Anna Book Awards 2025.
+permalink: /edizione-2025/nomination/
+---
+<h1>Nomination 2025</h1>
+<p>La shortlist dei cinque libri candidati al premio, scelti tra le letture che più hanno colpito la curatrice nel corso dell’anno.</p>
+<div class="edition-books">
+{% for book in site.data.editions['2025'].books %}{% include edition-book.html book=book %}{% endfor %}
+</div>
+<p><a href="{{ '/edizione-2025/' | relative_url }}">← Torna all'edizione 2025</a></p>

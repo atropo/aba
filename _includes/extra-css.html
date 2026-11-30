@@ -5,4 +5,10 @@
 .edition-book h3 { margin: .75rem 0 .25rem; }
 .edition-book p { margin: .25rem 0; }
 .edition-book .edition-rank { font-weight: bold; }
+.podium-book { display: grid; grid-template-columns: minmax(140px, 220px) minmax(0, 1fr); align-items: start; gap: 1.5rem; padding: 2rem 0; border-bottom: 1px solid #ddd; }
+.post-content .podium-book .podium-rank { grid-column: 1 / -1; margin: 0; font-size: clamp(1.4rem, 2.6vw, 1.9rem); font-weight: 700; line-height: 1.15; }
+.podium-book img { display: block; width: 100%; height: auto; }
+.podium-details h3 { margin: 0 0 .5rem; }
+.podium-details p { margin: 0 0 1rem; }
+@media (max-width: 600px) { .podium-book { grid-template-columns: 1fr; gap: 1rem; } .podium-book img { max-width: 220px; } }
 </style>

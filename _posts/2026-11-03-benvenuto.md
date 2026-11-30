@@ -15,4 +15,4 @@ author: autore
 
 La shortlist dell'edizione 2026 degli Anna Book Awards è in arrivo.
 
-La selezione dei cinque libri candidati sarà pubblicata qui quando sarà disponibile.
+La selezione dei cinque libri candidati sarà pubblicata qui quando Anna ci avrà comunicato le sue scelte.

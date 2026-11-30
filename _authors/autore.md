@@ -1,8 +1,7 @@
 ---
 layout: author
-photo: /assets/img/uploads/profile.png
 name: autore
-display_name: Anna Book Awards
+display_name: Anna and the team
 position: Il premio
 bio: Un premio annuale dedicato ai libri.
 ---

@@ -6,12 +6,14 @@ books:
     publisher: Feltrinelli
     isbn: "9788807895746"
     cover: /assets/img/covers/2024/novecento.jpg
+    description: "Abbandonato su un transatlantico e cresciuto a bordo, Novecento diventa un pianista straordinario. La sua storia è raccontata da un amico, tra musica, mare e il richiamo di una terra che non ha mai conosciuto."
     rank: 2
   - title: Il Vangelo secondo Gesù Cristo
     author: José Saramago
     publisher: Feltrinelli
     isbn: "9788807897085"
     cover: /assets/img/covers/2024/vangelo.jpg
+    description: "José Saramago ripercorre la vita di Gesù mettendone al centro l’esperienza umana, dalla nascita alla crocifissione, in una rilettura dei racconti evangelici. Sorgono domande sul destino, sulla fede e sul rapporto con Dio."
     rank: 3
   - title: I pesci non hanno gambe
     author: Jón Kalman Stefánsson
@@ -23,6 +25,7 @@ books:
     publisher: Einaudi
     isbn: "9788806223229"
     cover: /assets/img/covers/2024/meridiano.jpg
+    description: "Nella frontiera tra Stati Uniti e Messico dell’Ottocento, un ragazzo si unisce a una banda di cacciatori di scalpi. Nel paesaggio violento che attraversa incontra il giudice Holden, figura enigmatica e inquietante."
     rank: 1
   - title: Il colore viola
     author: Alice Walker
