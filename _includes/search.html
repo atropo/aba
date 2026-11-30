@@ -1,7 +1,7 @@
 <div class="search-wrapper">
-    <div class="search-form">
-        <input type="text" class="search-field" placeholder="{{ site.translations.text.search | default: 'Search' }}">
+    <div class="search-form" data-index-url="{{ '/search.json' | relative_url }}">
+        <input type="search" class="search-field" placeholder="Cerca libri, autori o edizioni" aria-label="Cerca libri, autori o edizioni" autocomplete="off">
         <svg class="icon-remove-sign"><use xlink:href="#icon-close"></use></svg>
-        <ul class="search-results search-list"></ul>
+        <ul class="search-results search-list" aria-live="polite"></ul>
     </div>
 </div>

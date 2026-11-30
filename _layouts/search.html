@@ -1,15 +1,22 @@
 ---
 ---
 [
-  {% assign posts = site.posts | where_exp:"post","post.is_generated != true" %}
-  {% assign date_format = site.date_format | default: "%d/%m/%Y" %}
+  {% assign separator = '' %}
+  {% assign posts = site.posts | where_exp: 'post', 'post.is_generated != true' %}
   {% for post in posts %}
-    {
-      "title"    : "{{ post.title | escape }}",
-      "tags"     : "{{ post.tags | array_to_sentence_string }}",
-      "categories" : "{{ post.category }}",
-      "url"      : "{{ site.baseurl }}{{ post.url }}",
-      "date"     : "{{ post.date | date: date_format }}"
-    } {% unless forloop.last %},{% endunless %}
+    {{ separator }}{"title": {{ post.title | jsonify }}, "detail": "Edizione", "url": {{ post.url | relative_url | jsonify }}, "terms": {{ post.title | jsonify }}}
+    {% assign separator = ',' %}
+  {% endfor %}
+  {% for entry in site.data.editions %}
+    {% assign edition = entry[1] %}
+    {% assign nomination_url = '/edizione-' | append: edition.year | append: '/nomination/' %}
+    {% assign nomination_page = site.pages | where: 'permalink', nomination_url | first %}
+    {% if nomination_page %}
+      {{ separator }}{"title": {{ nomination_page.title | jsonify }}, "detail": "Shortlist", "url": {{ nomination_url | relative_url | jsonify }}, "terms": {{ nomination_page.title | append: ' shortlist' | jsonify }}}
+      {% assign separator = ',' %}
+      {% for book in edition.books %}
+        {{ separator }}{"title": {{ book.title | jsonify }}, "detail": {{ book.author | append: ' · ' | append: edition.year | jsonify }}, "url": {{ nomination_url | relative_url | jsonify }}, "terms": {{ book.title | append: ' ' | append: book.author | append: ' ' | append: edition.year | jsonify }}}
+      {% endfor %}
+    {% endif %}
   {% endfor %}
 ]
