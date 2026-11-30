@@ -6,7 +6,7 @@ description: Anna Book Awards, il premio annuale dedicato ai libri.
 permalink: /about/
 ---
 
-<img class="img-rounded" src="/assets/img/uploads/profile.png" alt="Profilo" width="200">
+<img class="img-rounded" src="{{ '/assets/img/uploads/profile.png' | relative_url }}" alt="Profilo" width="200">
 
 # Anna Book Awards
 

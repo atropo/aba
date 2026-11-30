@@ -1,12 +1,24 @@
-.idea
+# Generated site and Jekyll caches
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+
+# Local dependencies and configuration
+/.bundle/
+/vendor/
+/node_modules/
+/.env
+/.env.*
+!.env.example
+
+# Editor and OS files
+/.idea/
+/.vscode/
 .DS_Store
-.sass-cache
-package-json.lock
-_site
-node_modules
-_drafts
-_site
-.jekyll-cache
-.sass-cache
-.bundle
-vendor
+*.swp
+
+# Local agent and cloud configuration
+/.agents/
+/.codex/
+/.aws/
