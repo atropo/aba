@@ -32,7 +32,9 @@ jobs:
         env:
           PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
-        run: bundle exec jekyll build --url "$PAGES_ORIGIN" --baseurl "$PAGES_BASE_PATH"
+        run: |
+          ruby -rjson -e 'File.write("/tmp/pages-config.yml", {"url" => ENV.fetch("PAGES_ORIGIN"), "baseurl" => ENV.fetch("PAGES_BASE_PATH")}.to_json)'
+          bundle exec jekyll build --config _config.yml,/tmp/pages-config.yml
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
