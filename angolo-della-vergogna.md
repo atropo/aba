@@ -8,6 +8,8 @@ permalink: /angolo-della-vergogna/
 
 ## Le letture peggiori degli ultimi anni
 
+<img class="shame-cover" src="{{ '/assets/img/splash/shame_books.jpeg' | relative_url }}" alt="Illustrazione di un bambino circondato da libri animati">
+
 Questa pagina non merita un posto in homepage. Il suo contenuto, del resto, parla da sé.
 
 Nella vita di chi legge si incontrano libri bellissimi: appassionanti, coinvolgenti, scritti così bene da farci dimenticare tutto il resto. E poi ci sono gli altri. Quelli che ci fanno guardare il numero di pagine rimaste con crescente preoccupazione e meritano, a modo loro, un posto nella storia. O almeno in questa pagina.
