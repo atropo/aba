@@ -13,6 +13,8 @@ menu:
     url: /
   - title: Il premio
     url: /about/
+  - title: L'angolo della vergogna
+    url: /angolo-della-vergogna/
   - title: Feed
     url: /feed.xml
 
