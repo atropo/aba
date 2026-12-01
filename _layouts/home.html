@@ -25,12 +25,12 @@ layout: main
                 <time datetime="{{ featured.date | date_to_xmlschema }}" class="date">
                     {% include date.html date=featured.date %}
                 </time>
-                <h1 class="title">{{ featured.title }}</h1>
+                <h1 class="title">{{ featured.hero_title | default: featured.title }}</h1>
                 <p class="description">{{ featured.subtitle }}</p>
                 <div class="buttons">
                     <a href="{{ featured.url | prepend: site.baseurl }}" role="button" class="button">
-                        <svg><use xlink:href="#icon-read"></use></svg>
-                        <span>{{ site.translations.button.read_now | default: "Read Now" }}</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4v2a4 4 0 0 0 4 4M17 6h3v2a4 4 0 0 1-4 4M12 14v4M8 20h8M9 18h6"/></svg>
+                        <span>Scopri questa edizione</span>
                     </a>
                 </div>
             </div>
