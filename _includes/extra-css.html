@@ -5,10 +5,13 @@
 .edition-book h3 { margin: .75rem 0 .25rem; }
 .edition-book p { margin: .25rem 0; }
 .edition-book .edition-rank { font-weight: bold; }
-.podium-book { display: grid; grid-template-columns: minmax(140px, 220px) minmax(0, 1fr); align-items: start; gap: 1.5rem; padding: 2rem 0; border-bottom: 1px solid #ddd; }
-.post-content .podium-book .podium-rank { grid-column: 1 / -1; margin: 0; font-size: clamp(1.4rem, 2.6vw, 1.9rem); font-weight: 700; line-height: 1.15; }
-.podium-book img { display: block; width: 100%; height: auto; }
-.podium-details h3 { margin: 0 0 .5rem; }
-.podium-details p { margin: 0 0 1rem; }
-@media (max-width: 600px) { .podium-book { grid-template-columns: 1fr; gap: 1rem; } .podium-book img { max-width: 220px; } }
+.podium-book { --rank-color: #93613d; display: grid; grid-template-columns: minmax(120px, 200px) minmax(0, 1fr); align-items: start; gap: 1.5rem; padding: 3.5rem 20px; }
+.podium-place-1 { --rank-color: #b88600; grid-template-columns: minmax(140px, 220px) minmax(0, 1fr); }
+.podium-place-2 { --rank-color: #636b70; }
+.podium-rank { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 1rem; border-bottom: 2px solid var(--rank-color); padding-bottom: .6rem; color: var(--rank-color); font-weight: 700; }
+.podium-number { font-family: Georgia, serif; font-size: clamp(3rem, 6vw, 4.5rem); line-height: 1; }
+.post-content .podium-book img { display: block; width: 100%; height: auto; padding: 0; box-shadow: 0 5px 16px rgba(0,0,0,.16); }
+.post-content .podium-details h3 { margin: 0 0 .5rem; padding: 0; font-family: Georgia, serif; font-size: 1.6rem; line-height: 1.2; }
+.post-content .podium-details p { margin: 0 0 1rem; padding: 0; }
+@media (max-width: 600px) { .podium-book, .podium-place-1 { grid-template-columns: 1fr; gap: 1rem; } .post-content .podium-book img { max-width: 220px; margin-left: 0; } }
 </style>
