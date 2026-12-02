@@ -1,4 +1,15 @@
 <style>
+.medal-table { max-width: 800px; margin: 3rem auto; padding: 0 20px; }
+.medal-author { display: grid; grid-template-columns: minmax(120px, 180px) minmax(0, 1fr); gap: 2rem; align-items: start; padding: 2.5rem 0; border-top: 1px solid #ddd; }
+.post-content .medal-portrait { width: 100%; aspect-ratio: 1; object-fit: cover; padding: 0; margin: 0; background: #ece9e1; }
+.medal-portrait-placeholder { display: flex; align-items: center; justify-content: center; color: #777; font-size: 4rem; }
+.post-content .medal-details h2 { padding: 0; margin: 0 0 .75rem; font-family: Georgia, serif; font-size: 1.8rem; line-height: 1.2; }
+.post-content .medal-counts { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: 0 0 1rem; padding: 0; font-size: .9rem; font-weight: bold; line-height: 1.5; }
+.medal-gold, .medal-rank-1 { color: #9a6a00; } .medal-silver, .medal-rank-2 { color: #62696d; } .medal-bronze, .medal-rank-3 { color: #925b36; }
+.post-content .medal-results { list-style: none; padding: 0; margin: 0; }
+.post-content .medal-results li { padding: .3rem 0; line-height: 1.6; }
+.medal-result-rank { font-weight: bold; }
+@media (max-width: 600px) { .medal-author { grid-template-columns: 1fr; gap: 1.25rem; } .post-content .medal-portrait { max-width: 160px; } }
 .hall-of-fame { max-width: 800px; margin: 2rem auto; padding: 0 20px; }
 .hall-winner { padding: 2rem 0; border-top: 1px solid #ddd; }
 .post-content .hall-winner h2 { margin: 0 0 1.5rem; padding: 0; color: #a87300; }

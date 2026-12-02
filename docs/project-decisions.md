@@ -29,6 +29,10 @@ Implementation: `_layouts/home.html`, `_sass/_hero.scss`, `_includes/header.html
 
 Implementation: `_includes/podium-book.html`, `_includes/extra-css.html`, `_sass/_post.scss`, `_layouts/post.html` and the edition posts in `_posts/`.
 
+## Author medal table and portraits
+
+The author medal table and its portrait generation workflow are documented in [author-portraits.md](author-portraits.md). Keep that record up to date when changing the visual style, generation tool, or image mapping.
+
 ## L'angolo della vergogna
 
 This deliberately tongue-in-cheek page collects books Anna disliked. Its subtitle is “Le letture peggiori degli ultimi anni”; the introductory copy is playful and sarcastic. It currently lists *Cambiare l’acqua ai fiori* and *La ragazza della palude*, with covers, authors, publishers, ISBNs and short synopses. Add future titles to `_data/vergogna.yml` rather than duplicating the page markup. The selected illustration is `assets/img/splash/shame_books.jpeg`, displayed without cropping.
@@ -45,6 +49,5 @@ The listed ISBNs and covers refer to identified Italian editions and do not nece
 
 ## Ideas discussed, not yet committed as requirements
 
-- An archive of winners across all editions. The 2022 and 2023 winners still need to be supplied by the user; do not invent them.
 - Purchase and library links, richer book details, a page explaining the award, a searchable or filterable catalogue, edition sharing, social previews and downloadable lists. These are possibilities, not approved implementation scope. Prefer static or browser-side approaches.
 - The shame corner can grow over time; do not assign a year or invent Anna's reason for disliking a book without her input.

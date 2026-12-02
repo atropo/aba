@@ -1,0 +1,40 @@
+---
+layout: page
+title: Medagliere autori
+permalink: /medagliere/
+---
+<h1>Il medagliere degli autori</h1>
+<p>Gli scrittori saliti sul podio degli Anna Book Awards, ordinati per ori, argenti e bronzi.</p>
+
+{% assign all_books = '' | split: '' %}
+{% for entry in site.data.editions %}
+  {% assign ranked_books = entry[1].books | where_exp: 'book', 'book.rank > 0' %}
+  {% assign all_books = all_books | concat: ranked_books %}
+{% endfor %}
+{% assign authors = all_books | map: 'author' | compact | uniq | sort_natural %}
+{% capture ordering %}{% for author in authors %}{% assign books = all_books | where: 'author', author %}{% assign gold = books | where: 'rank', 1 | size %}{% assign silver = books | where: 'rank', 2 | size %}{% assign bronze = books | where: 'rank', 3 | size %}{{ 9999 | minus: gold }}{{ 9999 | minus: silver }}{{ 9999 | minus: bronze }}{{ author }}|{% endfor %}{% endcapture %}
+{% assign ordered_authors = ordering | split: '|' | sort %}
+{% capture year_list %}{% for entry in site.data.editions %}{{ entry[0] }},{% endfor %}{% endcapture %}
+{% assign years = year_list | split: ',' | sort | reverse %}
+<div class="medal-table">
+  {% for item in ordered_authors %}
+    {% assign author = item | slice: 12, 999 %}
+    {% assign books = all_books | where: 'author', author %}
+    {% assign gold = books | where: 'rank', 1 | size %}
+    {% assign silver = books | where: 'rank', 2 | size %}
+    {% assign bronze = books | where: 'rank', 3 | size %}
+    {% assign portrait = site.data.author_portraits[author] %}
+    <article class="medal-author">
+      {% if portrait %}<img class="medal-portrait" src="{{ portrait | relative_url }}" alt="Ritratto illustrato di {{ author | escape }}" loading="lazy">{% else %}<div class="medal-portrait medal-portrait-placeholder" aria-hidden="true">✎</div>{% endif %}
+      <div class="medal-details">
+        <h2>{{ author | escape }}</h2>
+        <p class="medal-counts"><span class="medal-gold">{{ gold }} ori</span><span class="medal-silver">{{ silver }} argenti</span><span class="medal-bronze">{{ bronze }} bronzi</span></p>
+        <ul class="medal-results">
+          {% for year in years %}{% assign edition = site.data.editions[year] %}{% assign results = edition.books | where: 'author', author | where_exp: 'book', 'book.rank > 0' %}
+            {% for book in results %}<li><span class="medal-result-rank medal-rank-{{ book.rank }}">{% case book.rank %}{% when 1 %}Vincitore{% when 2 %}Secondo posto{% when 3 %}Terzo posto{% endcase %} {{ edition.year }}</span> con <a href="{{ '/edizione-' | append: edition.year | append: '/' | relative_url }}"><em>{{ book.title | escape }}</em></a></li>{% endfor %}
+          {% endfor %}
+        </ul>
+      </div>
+    </article>
+  {% endfor %}
+</div>
