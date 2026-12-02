@@ -1,0 +1,36 @@
+---
+layout: page
+title: Hall of Fame
+permalink: /hall-of-fame/
+---
+
+<h1>Hall of Fame</h1>
+<p>I libri vincitori degli Anna Book Awards, anno dopo anno.</p>
+
+{% capture year_list %}{% for entry in site.data.editions %}{{ entry[0] }},{% endfor %}{% endcapture %}
+{% assign years = year_list | split: ',' | sort | reverse %}
+<div class="hall-of-fame">
+  {% for year in years %}
+    {% assign edition = site.data.editions[year] %}
+    {% assign winner = edition.books | where: 'rank', 1 | first %}
+    <article class="hall-winner">
+      <h2>Vincitore {{ edition.year }}</h2>
+      <div class="hall-winner-content">
+        {% if winner and winner.cover %}
+          <img src="{{ winner.cover | relative_url }}" alt="Copertina di {{ winner.title | escape }}" loading="lazy">
+        {% else %}
+          <div class="hall-placeholder" role="img" aria-label="Copertina da annunciare">?</div>
+        {% endif %}
+        <div class="hall-winner-details">
+          {% if winner %}
+            <h3>{{ winner.title | escape }}</h3>
+            {% if winner.author or winner.publisher %}<p>{{ winner.author | escape }}{% if winner.publisher %} · {{ winner.publisher | escape }}{% endif %}{% if winner.isbn %}<br>ISBN {{ winner.isbn | escape }}{% endif %}</p>{% endif %}
+            {% if winner.description %}<p>{{ winner.description | escape }}</p>{% endif %}
+          {% else %}
+            <h3>To be announced</h3>
+          {% endif %}
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+</div>

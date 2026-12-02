@@ -1,4 +1,13 @@
 <style>
+.hall-of-fame { max-width: 800px; margin: 2rem auto; padding: 0 20px; }
+.hall-winner { padding: 2rem 0; border-top: 1px solid #ddd; }
+.post-content .hall-winner h2 { margin: 0 0 1.5rem; padding: 0; color: #a87300; }
+.hall-winner-content { display: grid; grid-template-columns: minmax(120px, 200px) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.post-content .hall-winner img { width: 100%; height: auto; margin: 0; padding: 0; box-shadow: 0 5px 16px rgba(0,0,0,.16); }
+.hall-placeholder { width: 100%; aspect-ratio: 2 / 3; display: flex; align-items: center; justify-content: center; background: #d3d3d3; color: #777; font: 5rem Georgia, serif; }
+.post-content .hall-winner-details h3 { margin: 0 0 .5rem; padding: 0; font-family: Georgia, serif; font-size: 1.6rem; line-height: 1.2; }
+.post-content .hall-winner-details p { margin: 0 0 1rem; padding: 0; }
+@media (max-width: 600px) { .hall-winner-content { grid-template-columns: 1fr; } .post-content .hall-winner img, .hall-placeholder { max-width: 200px; } }
 .edition-books { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 2rem; margin: 2rem 0; }
 .edition-book { min-width: 0; }
 .edition-book img { display: block; width: 100%; max-width: 240px; height: auto; }
