@@ -1,9 +1,9 @@
 <article class="podium-book podium-place-{{ include.book.rank }}">
   <div class="podium-rank"><span class="podium-number" aria-hidden="true">{{ include.book.rank }}º</span><span>{% case include.book.rank %}{% when 1 %}Vincitore dell’edizione {{ page.date | date: '%Y' }}{% when 2 %}Secondo classificato{% when 3 %}Terzo classificato{% else %}{{ include.book.rank }}º classificato{% endcase %}</span></div>
-  <img src="{{ include.book.cover | relative_url }}" alt="Copertina di {{ include.book.title | escape }}" loading="lazy">
+  {% if include.book.cover %}<img src="{{ include.book.cover | relative_url }}" alt="Copertina di {{ include.book.title | escape }}" loading="lazy">{% else %}<div class="cover-placeholder" aria-label="Copertina non disponibile"><span>ABA</span><small>Copertina<br>non disponibile</small></div>{% endif %}
   <div class="podium-details">
     <h3>{{ include.book.title | escape }}</h3>
-    <p>{{ include.book.author | escape }} · {{ include.book.publisher | escape }}<br>ISBN {{ include.book.isbn | escape }}</p>
-    <p>{{ include.book.description | escape }}</p>
+    {% if include.book.author or include.book.publisher or include.book.isbn %}<p>{{ include.book.author | escape }}{% if include.book.publisher %}{% if include.book.author %} · {% endif %}{{ include.book.publisher | escape }}{% endif %}{% if include.book.isbn %}<br>ISBN {{ include.book.isbn | escape }}{% endif %}</p>{% endif %}
+    {% if include.book.description %}<p>{{ include.book.description | escape }}</p>{% endif %}
   </div>
 </article>

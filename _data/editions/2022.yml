@@ -1,0 +1,24 @@
+year: 2022
+provisional: false
+books:
+  - title: Pastorale americana
+    author: Philip Roth
+    publisher: Einaudi
+    isbn: "9788806218034"
+    cover: /assets/img/covers/2022/pastorale.jpg
+    description: "Seymour Levov, detto lo Svedese, sembra incarnare il sogno americano: una famiglia, un lavoro e una vita agiata. Le scelte della figlia Merry sconvolgono quel mondo e lo costringono a confrontarsi con l'America degli anni della guerra in Vietnam."
+    rank: 1
+  - title: La strada
+    author: Cormac McCarthy
+    publisher: Einaudi
+    isbn: "9788806219369"
+    cover: /assets/img/covers/2022/strada.jpg
+    description: "In un mondo devastato, un padre e suo figlio percorrono una strada verso sud, cercando cibo e riparo. Il loro legame li sostiene mentre affrontano il freddo, la fame e il pericolo."
+    rank: 2
+  - title: Una vita come tante
+    author: Hanya Yanagihara
+    publisher: Sellerio
+    isbn: "9788838935688"
+    cover: /assets/img/covers/2022/vita.jpg
+    description: "Quattro amici si trasferiscono a New York e costruiscono le proprie vite tra ambizioni, legami e difficoltà. Al centro della storia c'è Jude, segnato da un passato doloroso che continua a influenzare le sue relazioni."
+    rank: 3

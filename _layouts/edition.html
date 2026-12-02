@@ -11,5 +11,5 @@ layout: aba
     {% if winners.size > 0 %}<div class="book-grid">{% for book in winners %}{% include book-card.html book=book rank=book.rank %}{% endfor %}</div>
     {% else %}<div class="empty-state"><h3>La classifica deve ancora essere annunciata</h3><p>Qui troverai i libri premiati quando saranno disponibili.</p></div>{% endif %}
   </section>
-  <div class="next-step"><div><p class="eyebrow">Cinque libri, una selezione</p><h2>La shortlist {{ edition.year }}</h2><p>Scopri tutti i titoli candidati all'edizione.</p></div><a class="button" href="{{ page.shortlist_url | relative_url }}">Vai alla shortlist <span aria-hidden="true">↗</span></a></div>
+  {% if page.shortlist_url %}<div class="next-step"><div><p class="eyebrow">Cinque libri, una selezione</p><h2>La shortlist {{ edition.year }}</h2><p>Scopri tutti i titoli candidati all'edizione.</p></div><a class="button" href="{{ page.shortlist_url | relative_url }}">Vai alla shortlist <span aria-hidden="true">↗</span></a></div>{% endif %}
 </div>

@@ -1,0 +1,24 @@
+year: 2023
+provisional: false
+books:
+  - title: La macchia umana
+    author: Philip Roth
+    publisher: Einaudi
+    isbn: "9788806222949"
+    cover: /assets/img/covers/2023/macchia.jpg
+    description: "Coleman Silk, professore di lettere classiche, vede la propria carriera travolta da un'accusa di razzismo. Mentre cerca di ricostruire la sua vita, un segreto del passato mette in discussione l'identità che ha costruito."
+    rank: 1
+  - title: Suttree
+    author: Cormac McCarthy
+    publisher: Einaudi
+    isbn: "9788806223984"
+    cover: /assets/img/covers/2023/suttree.jpg
+    description: "Sulle rive del Tennessee, Cornelius Suttree vive pescando e frequentando i margini di Knoxville. Tra incontri, perdita e momenti di comicità, attraversa un mondo popolato da figure indimenticabili."
+    rank: 2
+  - title: Brothers
+    author: Yu Hua
+    publisher: Feltrinelli
+    isbn: "9788807889882"
+    cover: /assets/img/covers/2023/brothers.jpg
+    description: "I fratellastri Li Testapelata e Song Gang crescono nella cittadina cinese di Liuzhen, attraversando la Rivoluzione culturale e le trasformazioni della Cina contemporanea. Le loro vite prendono strade diverse in una storia insieme comica e amara."
+    rank: 3
