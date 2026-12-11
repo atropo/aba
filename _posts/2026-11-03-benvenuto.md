@@ -3,8 +3,8 @@ date: 2026-11-03 10:00:00
 layout: post
 title: Edizione 2026
 hero_title: Anna Book Awards 2026
-subtitle: La shortlist è in arrivo.
-description: La selezione dei cinque libri candidati sarà annunciata prossimamente.
+subtitle: La shortlist è arrivata.
+description: Scopri i cinque libri candidati agli Anna Book Awards 2026.
 image: /assets/img/splash/books-fallen.jpg
 optimized_image: /assets/img/splash/books-fallen.jpg
 category: blog
@@ -14,6 +14,10 @@ tags:
 author: autore
 ---
 
-La shortlist dell'edizione 2026 degli Anna Book Awards è in arrivo.
+Il comitato del premio si è riunito e ha diramato le candidature per l'edizione 2026 degli Anna Book Awards.
 
-La selezione dei cinque libri candidati sarà pubblicata qui quando Anna ci avrà comunicato le sue scelte.
+Tra i candidati di quest'anno non figurano i pesi massimi né i vincitori delle scorse edizioni: si preannuncia un podio pieno di sorprese.
+
+<div class="edition-books">
+{% for book in site.data.editions['2026'].books %}{% include edition-book.html book=book %}{% endfor %}
+</div>

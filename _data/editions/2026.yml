@@ -1,3 +1,28 @@
 year: 2026
 provisional: false
-books: []
+books:
+  - title: Luce d'estate ed è subito notte
+    author: Jón Kalman Stefánsson
+    publisher: Iperborea
+    isbn: "9788870915174"
+    cover: /assets/img/covers/2026/luce.jpg
+  - title: La breve e favolosa vita di Oscar Wao
+    author: Junot Díaz
+    publisher: Mondadori
+    isbn: "9788804811558"
+    cover: /assets/img/covers/2026/oscar.jpg
+  - title: Anima
+    author: Wajdi Mouawad
+    publisher: Fazi
+    isbn: "9788876256110"
+    cover: /assets/img/covers/2026/anima.jpg
+  - title: Amatissima
+    author: Toni Morrison
+    publisher: Sperling & Kupfer · Pickwick
+    isbn: "9788868360931"
+    cover: /assets/img/covers/2026/amatissima.jpg
+  - title: Fiori per Algernon
+    author: Daniel Keyes
+    publisher: TEA
+    isbn: "9788850241910"
+    cover: /assets/img/covers/2026/fiori.jpg
