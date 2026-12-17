@@ -8,4 +8,4 @@ permalink: /about/
 
 # Anna Book Awards
 
-Anna Book Awards è un premio annuale dedicato ai libri. Ogni edizione presenta una shortlist di cinque candidati e celebra tre titoli sul podio.
+Anna Book Awards è un premio annuale dedicato ai libri. Ogni edizione presenta una shortlist di candidati e celebra tre titoli sul podio.

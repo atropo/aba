@@ -4,7 +4,7 @@ layout: post
 title: Edizione 2026
 hero_title: Anna Book Awards 2026
 subtitle: La shortlist è arrivata.
-description: Scopri i cinque libri candidati agli Anna Book Awards 2026.
+description: Scopri i sei libri candidati agli Anna Book Awards 2026.
 image: /assets/img/splash/books-fallen.jpg
 optimized_image: /assets/img/splash/books-fallen.jpg
 category: blog

@@ -26,3 +26,8 @@ books:
     publisher: TEA
     isbn: "9788850241910"
     cover: /assets/img/covers/2026/fiori.jpg
+  - title: American Psycho
+    author: Bret Easton Ellis
+    publisher: Einaudi · Super ET
+    isbn: "9788806219253"
+    cover: /assets/img/covers/2026/american-psycho.jpg

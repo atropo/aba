@@ -25,7 +25,7 @@ books:
     rank: 1
 ```
 
-Per pubblicare la shortlist sostituire `books: []` con i cinque libri. Per pubblicare il podio aggiungere `rank: 1`, `rank: 2` e `rank: 3` ai rispettivi libri; senza `rank` il libro appare solo nella shortlist. Rimuovere `provisional: true` o impostarlo a `false` quando i dati sono reali. Copiare le immagini in `assets/img/covers/`: se `cover` manca, appare una copertina segnaposto. Controllare i diritti delle immagini prima della pubblicazione. Google Books può essere consultato separatamente usando l'ISBN.
+Per pubblicare la shortlist sostituire `books: []` con l'elenco dei libri candidati. Per pubblicare il podio aggiungere `rank: 1`, `rank: 2` e `rank: 3` ai rispettivi libri; senza `rank` il libro appare solo nella shortlist. Rimuovere `provisional: true` o impostarlo a `false` quando i dati sono reali. Copiare le immagini in `assets/img/covers/`: se `cover` manca, appare una copertina segnaposto. Controllare i diritti delle immagini prima della pubblicazione. Google Books può essere consultato separatamente usando l'ISBN.
 
 Per aggiungere un anno, creare il file dati con nome `ANNO.yml`, copiare le due pagine in `edizioni/2026/` e `edizioni/2026/shortlist/` nelle corrispondenti cartelle del nuovo anno, aggiornando anno, URL e permalink nel front matter. L'anno più recente è evidenziato automaticamente in homepage. Non creare anni futuri prima di volerli mettere in evidenza.
 
