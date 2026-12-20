@@ -1,7 +1,12 @@
 ---
-layout: shortlist
-title: Shortlist 2026
-edition: "2026"
-edition_url: /edizioni/2026/
+layout: page
+title: Nomination 2026
+description: I libri candidati agli Anna Book Awards 2026.
 permalink: /edizioni/2026/shortlist/
 ---
+<h1>Nomination 2026</h1>
+<p>La shortlist dei sei libri candidati al premio, scelti tra le letture che più hanno colpito la curatrice nel corso dell’anno.</p>
+<div class="edition-books">
+{% for book in site.data.editions['2026'].books %}{% include edition-book.html book=book %}{% endfor %}
+</div>
+<p><a href="{{ '/benvenuto/' | relative_url }}">← Torna all'edizione 2026</a></p>

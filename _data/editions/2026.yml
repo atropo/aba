@@ -21,13 +21,19 @@ books:
     publisher: Sperling & Kupfer · Pickwick
     isbn: "9788868360931"
     cover: /assets/img/covers/2026/amatissima.jpg
+    description: "Dopo la fuga dalla schiavitù, Sethe cerca di ricostruire la propria vita in Ohio, ma il passato torna a tormentarla. Un romanzo potente sulla memoria, sul trauma e sulle ferite lasciate dalla schiavitù."
+    rank: 2
   - title: Fiori per Algernon
     author: Daniel Keyes
     publisher: TEA
     isbn: "9788850241910"
     cover: /assets/img/covers/2026/fiori.jpg
+    description: "Charlie Gordon si sottopone a un esperimento che promette di accrescere la sua intelligenza, già testato sul topo Algernon. Attraverso i diari di Charlie, il romanzo esplora il rapporto tra conoscenza, dignità e solitudine."
+    rank: 1
   - title: American Psycho
     author: Bret Easton Ellis
     publisher: Einaudi · Super ET
     isbn: "9788806219253"
     cover: /assets/img/covers/2026/american-psycho.jpg
+    description: "Patrick Bateman è un giovane yuppie di Wall Street ossessionato da status, consumi e apparenza. Dietro la facciata impeccabile si apre un ritratto disturbante della violenza e del vuoto della società degli anni Ottanta."
+    rank: 3

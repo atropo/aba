@@ -1,10 +1,10 @@
 ---
-date: 2026-11-03 10:00:00
+date: 2026-12-18 10:00:00
 layout: post
 title: Edizione 2026
 hero_title: Anna Book Awards 2026
-subtitle: La shortlist è arrivata.
-description: Scopri i sei libri candidati agli Anna Book Awards 2026.
+subtitle: Finalmente è uscita la classifica.
+description: Scopri il podio e tutti i libri candidati agli Anna Book Awards 2026.
 image: /assets/img/splash/books-fallen.jpg
 optimized_image: /assets/img/splash/books-fallen.jpg
 category: blog
@@ -14,10 +14,13 @@ tags:
 author: autore
 ---
 
-Il comitato del premio si è riunito e ha diramato le candidature per l'edizione 2026 degli Anna Book Awards.
+## I vincitori dell’edizione 2026
 
-Tra i candidati di quest'anno non figurano i pesi massimi né i vincitori delle scorse edizioni: si preannuncia un podio pieno di sorprese.
+Per la prima volta nella storia degli Anna Book Awards, un romanzo di fantascienza vince il primo premio: *Fiori per Algernon* di Daniel Keyes.
 
-<div class="edition-books">
-{% for book in site.data.editions['2026'].books %}{% include edition-book.html book=book %}{% endfor %}
+{% assign winners = site.data.editions['2026'].books | where_exp: 'book', 'book.rank > 0' | sort: 'rank' %}
+<div class="podium">
+{% for book in winners %}{% include podium-book.html book=book %}{% endfor %}
 </div>
+
+[Scopri tutti i libri della shortlist 2026]({{ '/edizioni/2026/shortlist/' | relative_url }})

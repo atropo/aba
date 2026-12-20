@@ -76,9 +76,7 @@ exclude:
   - Dockerfile
   - compose.yaml
   - .dockerignore
-  - edizioni/
   - esportazione/
   - vincitori.csv
-  - assets/css/aba.css
 
 version: v3.1.2
